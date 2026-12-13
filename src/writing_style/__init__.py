@@ -1,0 +1,1 @@
+"""TrustGap F7 writing style analysis."""
